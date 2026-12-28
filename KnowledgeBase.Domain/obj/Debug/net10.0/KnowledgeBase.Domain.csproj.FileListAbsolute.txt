@@ -1,0 +1,11 @@
+C:\Users\prabhav.khalya\source\repos\KnowledgeBase-BackEnd\KnowledgeBase.Domain\bin\Debug\net10.0\KnowledgeBase.Domain.deps.json
+C:\Users\prabhav.khalya\source\repos\KnowledgeBase-BackEnd\KnowledgeBase.Domain\bin\Debug\net10.0\KnowledgeBase.Domain.dll
+C:\Users\prabhav.khalya\source\repos\KnowledgeBase-BackEnd\KnowledgeBase.Domain\bin\Debug\net10.0\KnowledgeBase.Domain.pdb
+C:\Users\prabhav.khalya\source\repos\KnowledgeBase-BackEnd\KnowledgeBase.Domain\obj\Debug\net10.0\KnowledgeBase.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\prabhav.khalya\source\repos\KnowledgeBase-BackEnd\KnowledgeBase.Domain\obj\Debug\net10.0\KnowledgeBase.Domain.AssemblyInfoInputs.cache
+C:\Users\prabhav.khalya\source\repos\KnowledgeBase-BackEnd\KnowledgeBase.Domain\obj\Debug\net10.0\KnowledgeBase.Domain.AssemblyInfo.cs
+C:\Users\prabhav.khalya\source\repos\KnowledgeBase-BackEnd\KnowledgeBase.Domain\obj\Debug\net10.0\KnowledgeBase.Domain.csproj.CoreCompileInputs.cache
+C:\Users\prabhav.khalya\source\repos\KnowledgeBase-BackEnd\KnowledgeBase.Domain\obj\Debug\net10.0\KnowledgeBase.Domain.dll
+C:\Users\prabhav.khalya\source\repos\KnowledgeBase-BackEnd\KnowledgeBase.Domain\obj\Debug\net10.0\refint\KnowledgeBase.Domain.dll
+C:\Users\prabhav.khalya\source\repos\KnowledgeBase-BackEnd\KnowledgeBase.Domain\obj\Debug\net10.0\KnowledgeBase.Domain.pdb
+C:\Users\prabhav.khalya\source\repos\KnowledgeBase-BackEnd\KnowledgeBase.Domain\obj\Debug\net10.0\ref\KnowledgeBase.Domain.dll
