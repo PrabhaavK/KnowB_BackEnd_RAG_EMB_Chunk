@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="KnowledgeBase.Domain/KnowledgeBase.Domain.csproj" />
+  <Project Path="KnowledgeBase.Application/KnowledgeBase.Application.csproj" />
+  <Project Path="KnowledgeBase.Persistence/KnowledgeBase.Persistence.csproj" />
+  <Project Path="KnowledgeBase.Infrastructure/KnowledgeBase.Infrastructure.csproj" />
+  <Project Path="KnowBase.API/KnowBase.API.csproj" />
+  <Project Path="KnowledgeBase.Tests/KnowledgeBase.Tests.csproj" />
+</Solution>

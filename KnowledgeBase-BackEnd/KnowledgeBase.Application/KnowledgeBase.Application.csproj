@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>KnowledgeBase.Application</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\KnowledgeBase.Domain\KnowledgeBase.Domain.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Provider-neutral EF Core abstractions only (DbSet / async LINQ). No SQL Server provider here. -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="KnowledgeBase.Tests" />
+  </ItemGroup>
+</Project>

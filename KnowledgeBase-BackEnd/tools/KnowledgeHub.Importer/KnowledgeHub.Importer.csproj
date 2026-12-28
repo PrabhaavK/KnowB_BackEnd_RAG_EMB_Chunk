@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Stand-alone tool; not part of KnowledgeBase.slnx. No NuGet packages needed. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>KnowledgeHub.Importer</RootNamespace>
+    <AssemblyName>KnowledgeHub.Importer</AssemblyName>
+  </PropertyGroup>
+</Project>

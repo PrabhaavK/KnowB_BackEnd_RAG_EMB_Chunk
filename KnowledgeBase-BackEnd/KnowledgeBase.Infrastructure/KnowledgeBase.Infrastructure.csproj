@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>KnowledgeBase.Infrastructure</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\KnowledgeBase.Application\KnowledgeBase.Application.csproj" />
+    <ProjectReference Include="..\KnowledgeBase.Persistence\KnowledgeBase.Persistence.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Identity core, hosting, HttpClientFactory, Data Protection come from the shared framework. -->
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" />
+    <PackageReference Include="PdfPig" />
+    <PackageReference Include="DocumentFormat.OpenXml" />
+    <PackageReference Include="MailKit" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="KnowledgeBase.Tests" />
+  </ItemGroup>
+</Project>
